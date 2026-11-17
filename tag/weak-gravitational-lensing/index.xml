@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Weak Gravitational Lensing | Tim White</title>
+    <link>https://timwhite0.github.io/tag/weak-gravitational-lensing/</link>
+      <atom:link href="https://timwhite0.github.io/tag/weak-gravitational-lensing/index.xml" rel="self" type="application/rss+xml" />
+    <description>Weak Gravitational Lensing</description>
+    <generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Mon, 07 Sep 2026 00:00:00 +0000</lastBuildDate>
+    <image>
+      <url>https://timwhite0.github.io/media/icon_hu_5454f77d44f55e42.png</url>
+      <title>Weak Gravitational Lensing</title>
+      <link>https://timwhite0.github.io/tag/weak-gravitational-lensing/</link>
+    </image>
+    
+    <item>
+      <title>Neural posterior estimation for tomographic weak lensing mass mapping</title>
+      <link>https://timwhite0.github.io/publication/npe_mass_mapping/</link>
+      <pubDate>Mon, 07 Sep 2026 00:00:00 +0000</pubDate>
+      <guid>https://timwhite0.github.io/publication/npe_mass_mapping/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Neural posterior estimation for inferring weak lensing shear</title>
+      <link>https://timwhite0.github.io/publication/npe_shear/</link>
+      <pubDate>Fri, 10 Jul 2026 00:00:00 +0000</pubDate>
+      <guid>https://timwhite0.github.io/publication/npe_shear/</guid>
+      <description></description>
+    </item>
+    
+  </channel>
+</rss>

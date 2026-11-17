@@ -2,6 +2,46 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
+    <loc>https://timwhite0.github.io/tag/astronomy-image-processing/</loc>
+    <lastmod>2026-09-07T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+  </url><url>
+    <loc>https://timwhite0.github.io/tag/astrostatistics-techniques/</loc>
+    <lastmod>2026-09-07T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+  </url><url>
+    <loc>https://timwhite0.github.io/tag/bayesian-statistics/</loc>
+    <lastmod>2026-09-07T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+  </url><url>
+    <loc>https://timwhite0.github.io/tag/convolutional-neural-networks/</loc>
+    <lastmod>2026-09-07T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+  </url><url>
+    <loc>https://timwhite0.github.io/publication/npe_mass_mapping/</loc>
+    <lastmod>2026-09-07T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+  </url><url>
+    <loc>https://timwhite0.github.io/tag/observational-cosmology/</loc>
+    <lastmod>2026-09-07T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+  </url><url>
+    <loc>https://timwhite0.github.io/publication/</loc>
+    <lastmod>2026-09-07T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+  </url><url>
+    <loc>https://timwhite0.github.io/tags/</loc>
+    <lastmod>2026-09-07T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+  </url><url>
+    <loc>https://timwhite0.github.io/tag/weak-gravitational-lensing/</loc>
+    <lastmod>2026-09-07T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+  </url><url>
+    <loc>https://timwhite0.github.io/publication/npe_shear/</loc>
+    <lastmod>2026-07-10T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+  </url><url>
     <loc>https://timwhite0.github.io/</loc>
     <lastmod>2025-01-01T00:00:00+00:00</lastmod>
     <changefreq>weekly</changefreq>
@@ -34,10 +74,6 @@
     <lastmod>2024-08-05T08:00:00+00:00</lastmod>
     <changefreq>weekly</changefreq>
   </url><url>
-    <loc>https://timwhite0.github.io/tags/</loc>
-    <lastmod>2024-08-05T08:00:00+00:00</lastmod>
-    <changefreq>weekly</changefreq>
-  </url><url>
     <loc>https://timwhite0.github.io/project/</loc>
     <lastmod>2024-04-30T00:00:00+00:00</lastmod>
     <changefreq>weekly</changefreq>
@@ -56,10 +92,6 @@
   </url><url>
     <loc>https://timwhite0.github.io/talk/sequential-monte-carlo-for-detecting-and-deblending-objects-in-astronomical-images/</loc>
     <lastmod>2023-12-15T08:00:00+00:00</lastmod>
-    <changefreq>weekly</changefreq>
-  </url><url>
-    <loc>https://timwhite0.github.io/publication/</loc>
-    <lastmod>2023-12-15T00:00:00+00:00</lastmod>
     <changefreq>weekly</changefreq>
   </url><url>
     <loc>https://timwhite0.github.io/publication/white_regier_2023/</loc>

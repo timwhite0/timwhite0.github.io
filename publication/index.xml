@@ -5,12 +5,28 @@
     <link>https://timwhite0.github.io/publication/</link>
       <atom:link href="https://timwhite0.github.io/publication/index.xml" rel="self" type="application/rss+xml" />
     <description>Publications</description>
-    <generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Fri, 15 Dec 2023 00:00:00 +0000</lastBuildDate>
+    <generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Mon, 07 Sep 2026 00:00:00 +0000</lastBuildDate>
     <image>
       <url>https://timwhite0.github.io/media/icon_hu_5454f77d44f55e42.png</url>
       <title>Publications</title>
       <link>https://timwhite0.github.io/publication/</link>
     </image>
+    
+    <item>
+      <title>Neural posterior estimation for tomographic weak lensing mass mapping</title>
+      <link>https://timwhite0.github.io/publication/npe_mass_mapping/</link>
+      <pubDate>Mon, 07 Sep 2026 00:00:00 +0000</pubDate>
+      <guid>https://timwhite0.github.io/publication/npe_mass_mapping/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Neural posterior estimation for inferring weak lensing shear</title>
+      <link>https://timwhite0.github.io/publication/npe_shear/</link>
+      <pubDate>Fri, 10 Jul 2026 00:00:00 +0000</pubDate>
+      <guid>https://timwhite0.github.io/publication/npe_shear/</guid>
+      <description></description>
+    </item>
     
     <item>
       <title>Sequential Monte Carlo for detecting and deblending objects in astronomical images</title>
